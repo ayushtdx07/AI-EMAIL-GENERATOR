@@ -1,0 +1,288 @@
+# 🚀 AI Cold Email Generator
+
+<p align="center">
+  <strong>AI-powered MERN application that generates personalized Cold Emails, LinkedIn Messages, and Follow-up Emails using Groq LLM.</strong>
+</p>
+
+<p align="center">
+  <a href="https://ai-cold-email-generator-kohl.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" /></a>
+  <a href="https://github.com/dhanal-yuvraj/ai-cold-email-generator"><img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" /></a>
+</p>
+
+<p align="center">
+
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js)
+![Express](https://img.shields.io/badge/Express.js-000000?logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb)
+![JWT](https://img.shields.io/badge/JWT-Authentication-orange)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker)
+![Groq](https://img.shields.io/badge/Groq-AI-purple)
+
+</p>
+
+---
+
+# 🌐 Live Demo
+
+### 🚀 Live Application
+
+https://ai-cold-email-generator-kohl.vercel.app
+
+### 💻 GitHub Repository
+
+https://github.com/dhanal-yuvraj/ai-cold-email-generator
+
+---
+
+# 📖 Overview
+
+AI Cold Email Generator is a production-ready full-stack MERN application that leverages Generative AI to create personalized outreach messages within seconds.
+
+Instead of manually writing emails, users simply provide a prompt and the application instantly generates:
+
+* ✉️ Professional Cold Emails
+* 💼 LinkedIn Connection Messages
+* 🔁 Follow-up Emails
+
+The platform also includes secure authentication, OTP email verification, AI-generated email history, and a responsive user interface.
+
+---
+
+# ✨ Features
+
+## 🤖 AI Features
+
+* AI-powered Cold Email Generation
+* LinkedIn Message Generator
+* Follow-up Email Generator
+* Prompt-based Personalized Responses
+* Professional Email Formatting
+
+### 🔐 Authentication
+
+* JWT Authentication
+* Email OTP Verification
+* Password Hashing using bcrypt
+* Protected Routes
+* Secure Login & Registration
+
+### 📋 Productivity
+
+* Email Generation History
+* Responsive Dashboard
+* Modern UI
+* Real-time AI Responses
+
+---
+
+# 🛠 Tech Stack
+
+### Frontend
+
+* React.js
+* Vite
+* Tailwind CSS
+* Axios
+* React Router DOM
+
+### Backend
+
+* Node.js
+* Express.js
+* JWT Authentication
+* Nodemailer
+* Groq AI API
+
+### Database
+
+* MongoDB Atlas
+* Mongoose
+
+### DevOps
+
+* Docker
+* Docker Compose
+* GitHub Actions
+* Render
+* Vercel
+
+---
+
+# 📂 Project Structure
+
+```text
+AI-COLD-EMAIL-GENERATOR
+
+client/
+ ├── src/
+ ├── assets/
+ └── public/
+
+server/
+ ├── config/
+ ├── controllers/
+ ├── middleware/
+ ├── models/
+ ├── routes/
+ ├── services/
+ └── server.js
+
+docker-compose.yml
+README.md
+```
+
+---
+
+# 🚀 Getting Started
+
+## Clone Repository
+
+```bash
+git clone https://github.com/dhanal-yuvraj/ai-cold-email-generator.git
+
+cd ai-cold-email-generator
+```
+
+---
+
+## Install Dependencies
+
+```bash
+npm run install:all
+```
+
+---
+
+## Environment Variables
+
+### Server
+
+```env
+PORT=5000
+MONGODB_URI=
+JWT_SECRET=
+GROQ_API_KEY=
+EMAIL_USER=
+EMAIL_PASS=
+FRONTEND_URL=
+```
+
+### Client
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+---
+
+## Run Locally
+
+```bash
+npm run dev
+```
+
+Frontend
+
+```text
+http://localhost:5173
+```
+
+Backend
+
+```text
+http://localhost:5000
+```
+
+---
+
+# 🐳 Docker
+
+Run the application using Docker:
+
+```bash
+docker-compose up --build
+```
+
+Stop the containers:
+
+```bash
+docker-compose down
+```
+
+---
+
+# 📡 REST API
+
+| Method | Endpoint                 | Description            |
+| ------ | ------------------------ | ---------------------- |
+| POST   | `/api/auth/register`     | Register User          |
+| POST   | `/api/auth/verify-otp`   | Verify OTP             |
+| POST   | `/api/auth/login`        | Login                  |
+| POST   | `/api/ai/generate-email` | Generate AI Email      |
+| GET    | `/api/ai/history`        | Retrieve Email History |
+
+---
+
+# 🔒 Security Features
+
+* JWT Authentication
+* Password Hashing (bcrypt)
+* Environment Variable Protection
+* Input Validation
+* Protected API Routes
+* CORS Configuration
+
+---
+
+# 🚀 Deployment
+
+| Service  | Platform      |
+| -------- | ------------- |
+| Frontend | Vercel        |
+| Backend  | Render        |
+| Database | MongoDB Atlas |
+
+---
+
+# 📈 Future Enhancements
+
+* Resume Upload & AI Personalization
+* Company Research Integration
+* AI Tone Selection
+* Gmail API Integration
+* Export Emails as PDF
+* Saved Email Templates
+* Team Workspace
+* Analytics Dashboard
+
+---
+
+# 📚 Key Learnings
+
+This project helped me strengthen my understanding of:
+
+* Building scalable MERN applications
+* RESTful API development
+* JWT Authentication & Authorization
+* Email OTP Verification
+* MongoDB Atlas integration
+* Docker & Containerization
+* GitHub Actions CI/CD
+* Secure Environment Variable Management
+* AI API Integration using Groq
+* Deploying full-stack applications using Render & Vercel
+
+---
+
+# 👨‍💻 Author
+
+**Dhanal Yuvraj**
+
+* GitHub: https://github.com/dhanal-yuvraj
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a **⭐ Star** on GitHub.
